@@ -1,6 +1,6 @@
 ## EXPERIMENT NO. 3 – STAIRCASE WIRING
 
-| **Name:P.Aabidh MMohamed** | | **Reg. No.:26002940** | |
+| **Name:P.Aabidh Mohamed** | | **Reg. No.:26002940** | |
 |---|---|---|---|
 | **Date:2/12/2026** | | **Batch / Section:260DJ121** | |
 
